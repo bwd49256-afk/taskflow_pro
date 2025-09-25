@@ -1,0 +1,125 @@
+/* تخصيصات عامة */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* تحسينات للعرض على الجوال */
+@media (max-width: 768px) {
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    
+    .table-responsive {
+        font-size: 0.9rem;
+    }
+}
+
+/* تخصيص الكروت */
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.card-header {
+    border-bottom: 1px solid #eee;
+    background-color: #fff;
+}
+
+/* تخصيص الجداول */
+.table th {
+    border-top: none;
+    font-weight: 600;
+    color: #495057;
+}
+
+/* الأزرار المخصصة */
+.btn {
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.btn-sm {
+    border-radius: 4px;
+}
+
+/* تخصيص الشريط الجانبي إذا أضفنا واحداً مستقبلاً */
+.sidebar {
+    background: #2c3e50;
+    min-height: 100vh;
+}
+
+.sidebar .nav-link {
+    color: #fff;
+    padding: 0.75rem 1rem;
+    border-radius: 0.25rem;
+    margin: 0.1rem 0;
+}
+
+.sidebar .nav-link:hover {
+    background: #34495e;
+}
+
+/* إحصائيات لوحة التحكم */
+.stats-card {
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.stats-number {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #007bff;
+}
+
+.stats-label {
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+/* تخصيص الحالة status badges */
+.badge {
+    font-size: 0.75em;
+    padding: 0.4em 0.6em;
+}
+
+/* تخصيص النماذج */
+.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0,123,255,0.25);
+}
+
+/* تخصيص القوائم المنسدلة */
+.dropdown-menu {
+    border: none;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* تحسينات للعرض RTL */
+[dir="rtl"] .dropdown-menu {
+    text-align: right;
+}
+
+[dir="rtl"] .form-select {
+    padding-right: 0.75rem;
+    padding-left: 2.25rem;
+}
+
+/* تخصيص Pagination */
+.pagination {
+    justify-content: center;
+}
+
+/* تخصيص الرسوم البيانية */
+.chart-container {
+    position: relative;
+    height: 300px;
+    width: 100%;
+}

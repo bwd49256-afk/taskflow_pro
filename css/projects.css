@@ -1,0 +1,44 @@
+.project-card {
+    transition: all 0.3s ease;
+    border: 1px solid #e3e6f0;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-color: #4e73df;
+}
+
+.project-card .card-header {
+    background: linear-gradient(135deg, #f8f9fc 0%, #e3e6f0 100%);
+    border-bottom: 2px solid #4e73df;
+}
+
+.project-meta .col-6 {
+    margin-bottom: 0.5rem;
+}
+
+.progress {
+    background-color: #eaecf4;
+    border-radius: 3px;
+}
+
+.progress-bar {
+    background: linear-gradient(135deg, #4e73df 0%, #224abe 100%);
+    transition: width 0.6s ease;
+}
+
+@media (max-width: 768px) {
+    .project-card .btn-group {
+        flex-direction: column;
+    }
+    
+    .project-card .btn-group .btn {
+        margin-bottom: 0.25rem;
+        border-radius: 0.25rem;
+    }
+    
+    .project-meta .col-6 {
+        margin-bottom: 0.75rem;
+    }
+}
